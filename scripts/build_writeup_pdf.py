@@ -283,7 +283,7 @@ def build_pdf(render_preview: bool = False) -> None:
       <div class="fig-wrap">
         <img src="fig_paper_rc.png" width="490" />
       </div>
-      <p class="fcap"><b>Fig. 2.</b> Monochrome risk&ndash;coverage curves comparing PatramGuard (solid black, filled dot at operating point) against B1, B2, and B3 baselines across four benchmarks. The dotted horizontal line denotes 98% accepted accuracy. PatramGuard achieves the lowest AURC across all five evaluated datasets.</p>
+      <p class="fcap"><b>Fig. 2.</b> Risk&ndash;coverage curves comparing PatramGuard (solid green, filled dot at operating point) against B1, B2, and B3 baselines across four benchmarks. The dotted horizontal line denotes 98% accepted accuracy. PatramGuard achieves the lowest AURC across all five evaluated datasets.</p>
 
       <h2>IV. Ablations and Failure Analysis</h2>
       <p class="tcap"><b>TABLE II.</b> Component and preprocessing ablations on <code>OCRBench</code>, <code>CORD-v2</code>, and early <code>Stress</code> runs.</p>

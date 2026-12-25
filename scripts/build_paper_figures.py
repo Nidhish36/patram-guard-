@@ -84,10 +84,10 @@ def build_rc_figure(out_path: Path) -> None:
         ("ocrbench250", "(d) OCRBench (n=250)", 78, 101.2),
     ]
     styles = [
-        ("PatramGuard", "#111111", "-", 1.9, "PatramGuard"),
-        ("B3_raw_logprob_gate", "#4d4d4d", ":", 1.35, "B3 LogProb Gate"),
-        ("B2_native_abstention", "#737373", "-.", 1.2, "B2 Native Abstain"),
-        ("B1_vanilla_always_accept", "#9e9e9e", "--", 1.2, "B1 Vanilla"),
+        ("PatramGuard", "#15803d", "-", 1.9, "PatramGuard"),
+        ("B3_raw_logprob_gate", "#2980b9", ":", 1.4, "B3 LogProb Gate"),
+        ("B2_native_abstention", "#e67e22", "-.", 1.25, "B2 Native Abstain"),
+        ("B1_vanilla_always_accept", "#c0392b", "--", 1.25, "B1 Vanilla"),
     ]
 
     fig, axes = plt.subplots(1, 4, figsize=(11.2, 2.55), dpi=220)
@@ -107,9 +107,11 @@ def build_rc_figure(out_path: Path) -> None:
         sc = ax.scatter(
             [pg["accept_coverage"] * 100.0],
             [pg["accepted_accuracy"] * 100.0],
-            color="#111111",
-            s=28,
+            color="#15803d",
+            s=30,
             zorder=6,
+            edgecolors="#064e3b",
+            linewidths=0.6,
             label="Operating Point",
         )
         if "Operating Point" not in legend_handles:
