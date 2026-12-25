@@ -1,0 +1,32 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments & secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Packaging & build artifacts
+*.egg-info/
+dist/
+build/
+
+# Jupyter & OS files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Generated local scratch outputs (recreated by eval.py / --preview)
+data/synthetic_stress/
+results/pdf_preview*/
+results/metrics.json
+results/predictions.jsonl
+results/risk_coverage_curve.png
+*.tmp.pdf
