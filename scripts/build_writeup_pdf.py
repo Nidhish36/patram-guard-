@@ -199,6 +199,7 @@ def build_pdf(render_preview: bool = False) -> None:
       <!-- ============================ PAGE 1 ============================ -->
       <div class="title-block">
         <h1>PatramGuard: Selective Prediction and Prompt-Injection<br/>Defense for Patram 1.5</h1>
+        <p style="font-size: 8.8pt; color: #111111; margin: 2pt 0 2.5pt 0; font-weight: normal;">Nidhish N Poojary, Sahithya Sambhrama</p>
         <p class="subtitle">Patram Innovision Hackathon &mdash; Track 3: Zero Silent Errors</p>
         <p class="meta">Focal Document Reader: <code>bharatgenai/Patram1.5-7B</code> (fp16, Kaggle T4&times;2) &nbsp;|&nbsp; Code &amp; Data: github.com/Nidhish36/patram-guard-</p>
       </div>
