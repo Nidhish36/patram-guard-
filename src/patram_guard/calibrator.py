@@ -1,4 +1,4 @@
-"""Grandmaster v5 meta-stack, SPAR Percentile-Rank Alignment, Cross-Conformal SCRC & INR cost metrics.
+"""PatramGuard meta-stack, SPAR Percentile-Rank Alignment, Cross-Conformal SCRC & INR cost metrics.
 
 Combines:
 - SPAR Percentile-Rank Alignment (arXiv:2612.39637) for cross-domain score stability
@@ -61,8 +61,8 @@ FEATURE_NAMES: Tuple[str, ...] = (
     "is_id_field",
 )
 
-# Optional v5 research features (SPAR arXiv:2612.39637, DIQA 2612.27669, Debiased YN 2612.32927, VGS, GRC)
-V5_OPTIONAL_FEATURES: Tuple[str, ...] = (
+# Optional SPAR/research features (SPAR arXiv:2612.39637, DIQA 2612.27669, Debiased YN 2612.32927, VGS, GRC)
+SPAR_OPTIONAL_FEATURES: Tuple[str, ...] = (
     "vlm_diqa",
     "debiased_yn",
     "vgs",

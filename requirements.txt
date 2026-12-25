@@ -1,4 +1,4 @@
-# Core dependencies for PatramGuard v5 (Track 3: Zero Silent Errors)
+# Core dependencies for PatramGuard (Track 3: Zero Silent Errors)
 # Verified on Kaggle GPU T4 x2 (fp16, 15.54 GB VRAM)
 
 numpy>=1.24.0
@@ -18,7 +18,7 @@ einops>=0.7.0
 huggingface_hub>=0.23.0
 datasets>=2.18.0
 
-# PatramGuard v5 cross-model witness & Empirical-Bayes meta-stack
+# Cross-model witness & Empirical-Bayes meta-stack
 rapidocr-onnxruntime>=1.3.0
 lightgbm>=4.0.0
 catboost>=1.2.0

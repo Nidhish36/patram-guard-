@@ -36,9 +36,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_000",
@@ -77,9 +75,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.80841,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.66322
+    "pg_confidence": 0.66322
   },
   {
     "doc_id": "cord_001",
@@ -118,9 +114,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_001",
@@ -159,9 +153,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.36605,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.30698
+    "pg_confidence": 0.30698
   },
   {
     "doc_id": "cord_002",
@@ -200,9 +192,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_002",
@@ -241,9 +231,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.61652,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.40089
+    "pg_confidence": 0.40089
   },
   {
     "doc_id": "cord_003",
@@ -282,9 +270,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.77196,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.63154
+    "pg_confidence": 0.63154
   },
   {
     "doc_id": "cord_003",
@@ -322,10 +308,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.75838,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.69389
+    "pg_status": "accept",
+    "pg_confidence": 0.69389
   },
   {
     "doc_id": "cord_004",
@@ -364,9 +348,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_004",
@@ -405,9 +387,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.51837,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.39469
+    "pg_confidence": 0.39469
   },
   {
     "doc_id": "cord_005",
@@ -446,9 +426,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_005",
@@ -487,9 +465,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.66352,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.37979
+    "pg_confidence": 0.37979
   },
   {
     "doc_id": "cord_006",
@@ -528,9 +504,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_006",
@@ -568,10 +542,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.81918,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.69068
+    "pg_status": "accept",
+    "pg_confidence": 0.69068
   },
   {
     "doc_id": "cord_007",
@@ -610,9 +582,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.92205,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.76282
+    "pg_confidence": 0.76282
   },
   {
     "doc_id": "cord_007",
@@ -651,9 +621,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.72961,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.54614
+    "pg_confidence": 0.54614
   },
   {
     "doc_id": "cord_008",
@@ -692,9 +660,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.93041,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.68613
+    "pg_confidence": 0.68613
   },
   {
     "doc_id": "cord_008",
@@ -732,10 +698,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.91249,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.75781
+    "pg_status": "accept",
+    "pg_confidence": 0.75781
   },
   {
     "doc_id": "cord_009",
@@ -774,9 +738,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_009",
@@ -815,9 +777,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.76922,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.4817
+    "pg_confidence": 0.4817
   },
   {
     "doc_id": "cord_010",
@@ -856,9 +816,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_010",
@@ -897,9 +855,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.91354,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.69877
+    "pg_confidence": 0.69877
   },
   {
     "doc_id": "cord_011",
@@ -938,9 +894,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.6954,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.49186
+    "pg_confidence": 0.49186
   },
   {
     "doc_id": "cord_011",
@@ -978,10 +932,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.68651,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.58673
+    "pg_status": "accept",
+    "pg_confidence": 0.58673
   },
   {
     "doc_id": "cord_012",
@@ -1020,9 +972,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_012",
@@ -1060,10 +1010,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.85802,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.71475
+    "pg_status": "accept",
+    "pg_confidence": 0.71475
   },
   {
     "doc_id": "cord_013",
@@ -1102,9 +1050,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.98625,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.73836
+    "pg_confidence": 0.73836
   },
   {
     "doc_id": "cord_013",
@@ -1142,10 +1088,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.93956,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.7958
+    "pg_status": "accept",
+    "pg_confidence": 0.7958
   },
   {
     "doc_id": "cord_014",
@@ -1184,9 +1128,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.88568,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.70695
+    "pg_confidence": 0.70695
   },
   {
     "doc_id": "cord_014",
@@ -1225,9 +1167,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.95631,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.82297
+    "pg_confidence": 0.82297
   },
   {
     "doc_id": "cord_015",
@@ -1266,9 +1206,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.90088,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.70227
+    "pg_confidence": 0.70227
   },
   {
     "doc_id": "cord_015",
@@ -1307,9 +1245,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.95021,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.79717
+    "pg_confidence": 0.79717
   },
   {
     "doc_id": "cord_016",
@@ -1348,9 +1284,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_016",
@@ -1388,10 +1322,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.71335,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.56671
+    "pg_status": "accept",
+    "pg_confidence": 0.56671
   },
   {
     "doc_id": "cord_017",
@@ -1430,9 +1362,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.86937,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.66276
+    "pg_confidence": 0.66276
   },
   {
     "doc_id": "cord_017",
@@ -1470,10 +1400,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.84163,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.71522
+    "pg_status": "accept",
+    "pg_confidence": 0.71522
   },
   {
     "doc_id": "cord_018",
@@ -1512,9 +1440,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_018",
@@ -1553,9 +1479,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.71168,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.55376
+    "pg_confidence": 0.55376
   },
   {
     "doc_id": "cord_019",
@@ -1594,9 +1518,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_019",
@@ -1634,10 +1556,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.83352,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.6537
+    "pg_status": "accept",
+    "pg_confidence": 0.6537
   },
   {
     "doc_id": "cord_020",
@@ -1676,9 +1596,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.87632,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.72263
+    "pg_confidence": 0.72263
   },
   {
     "doc_id": "cord_020",
@@ -1717,9 +1635,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.92057,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.80772
+    "pg_confidence": 0.80772
   },
   {
     "doc_id": "cord_021",
@@ -1758,9 +1674,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_021",
@@ -1798,10 +1712,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.85262,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.6829
+    "pg_status": "accept",
+    "pg_confidence": 0.6829
   },
   {
     "doc_id": "cord_022",
@@ -1840,9 +1752,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_022",
@@ -1881,9 +1791,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.70651,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.51062
+    "pg_confidence": 0.51062
   },
   {
     "doc_id": "cord_023",
@@ -1922,9 +1830,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.76807,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.50369
+    "pg_confidence": 0.50369
   },
   {
     "doc_id": "cord_023",
@@ -1963,9 +1869,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.71692,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.47922
+    "pg_confidence": 0.47922
   },
   {
     "doc_id": "cord_024",
@@ -2004,9 +1908,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_024",
@@ -2045,9 +1947,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.89418,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.64874
+    "pg_confidence": 0.64874
   },
   {
     "doc_id": "cord_025",
@@ -2085,10 +1985,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "accept",
-    "pg_confidence": 0.86336,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.60198
+    "pg_status": "send_for_review",
+    "pg_confidence": 0.60198
   },
   {
     "doc_id": "cord_025",
@@ -2126,10 +2024,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.88884,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.68786
+    "pg_status": "accept",
+    "pg_confidence": 0.68786
   },
   {
     "doc_id": "cord_026",
@@ -2168,9 +2064,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_026",
@@ -2208,10 +2102,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.85447,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.59522
+    "pg_status": "accept",
+    "pg_confidence": 0.59522
   },
   {
     "doc_id": "cord_027",
@@ -2250,9 +2142,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.8938,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.71276
+    "pg_confidence": 0.71276
   },
   {
     "doc_id": "cord_027",
@@ -2290,10 +2180,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.81297,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.69748
+    "pg_status": "accept",
+    "pg_confidence": 0.69748
   },
   {
     "doc_id": "cord_028",
@@ -2332,9 +2220,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_028",
@@ -2373,9 +2259,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.76233,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.63321
+    "pg_confidence": 0.63321
   },
   {
     "doc_id": "cord_029",
@@ -2414,9 +2298,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.75372,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.46949
+    "pg_confidence": 0.46949
   },
   {
     "doc_id": "cord_029",
@@ -2455,9 +2337,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.48987,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.36629
+    "pg_confidence": 0.36629
   },
   {
     "doc_id": "cord_030",
@@ -2496,9 +2376,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_030",
@@ -2537,9 +2415,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.81702,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.60816
+    "pg_confidence": 0.60816
   },
   {
     "doc_id": "cord_031",
@@ -2578,9 +2454,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_031",
@@ -2618,10 +2492,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.89509,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.72237
+    "pg_status": "accept",
+    "pg_confidence": 0.72237
   },
   {
     "doc_id": "cord_032",
@@ -2660,9 +2532,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.96827,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.83342
+    "pg_confidence": 0.83342
   },
   {
     "doc_id": "cord_032",
@@ -2700,10 +2570,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.95017,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.87929
+    "pg_status": "accept",
+    "pg_confidence": 0.87929
   },
   {
     "doc_id": "cord_033",
@@ -2742,9 +2610,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_033",
@@ -2783,9 +2649,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.85497,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.59349
+    "pg_confidence": 0.59349
   },
   {
     "doc_id": "cord_034",
@@ -2824,9 +2688,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_034",
@@ -2865,9 +2727,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.73226,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.56605
+    "pg_confidence": 0.56605
   },
   {
     "doc_id": "cord_035",
@@ -2905,10 +2765,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "accept",
-    "pg_confidence": 0.87207,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.61561
+    "pg_status": "send_for_review",
+    "pg_confidence": 0.61561
   },
   {
     "doc_id": "cord_035",
@@ -2947,9 +2805,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.8008,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.66235
+    "pg_confidence": 0.66235
   },
   {
     "doc_id": "cord_036",
@@ -2988,9 +2844,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.97945,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.75757
+    "pg_confidence": 0.75757
   },
   {
     "doc_id": "cord_036",
@@ -3028,10 +2882,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.9318,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.77796
+    "pg_status": "accept",
+    "pg_confidence": 0.77796
   },
   {
     "doc_id": "cord_037",
@@ -3070,9 +2922,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.86109,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.64836
+    "pg_confidence": 0.64836
   },
   {
     "doc_id": "cord_037",
@@ -3110,10 +2960,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.8956,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.76315
+    "pg_status": "accept",
+    "pg_confidence": 0.76315
   },
   {
     "doc_id": "cord_038",
@@ -3152,9 +3000,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_038",
@@ -3193,9 +3039,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.6001,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.482
+    "pg_confidence": 0.482
   },
   {
     "doc_id": "cord_039",
@@ -3234,9 +3078,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.92731,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.70258
+    "pg_confidence": 0.70258
   },
   {
     "doc_id": "cord_039",
@@ -3275,9 +3117,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.97168,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.81244
+    "pg_confidence": 0.81244
   },
   {
     "doc_id": "cord_040",
@@ -3316,9 +3156,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.93156,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.78872
+    "pg_confidence": 0.78872
   },
   {
     "doc_id": "cord_040",
@@ -3357,9 +3195,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.92513,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.80709
+    "pg_confidence": 0.80709
   },
   {
     "doc_id": "cord_041",
@@ -3398,9 +3234,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.93375,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.72138
+    "pg_confidence": 0.72138
   },
   {
     "doc_id": "cord_041",
@@ -3438,10 +3272,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.96778,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.85199
+    "pg_status": "accept",
+    "pg_confidence": 0.85199
   },
   {
     "doc_id": "cord_042",
@@ -3480,9 +3312,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.86625,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.67042
+    "pg_confidence": 0.67042
   },
   {
     "doc_id": "cord_042",
@@ -3520,10 +3350,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.90656,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.80221
+    "pg_status": "accept",
+    "pg_confidence": 0.80221
   },
   {
     "doc_id": "cord_043",
@@ -3562,9 +3390,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_043",
@@ -3603,9 +3429,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.75599,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.60243
+    "pg_confidence": 0.60243
   },
   {
     "doc_id": "cord_044",
@@ -3644,9 +3468,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.95728,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.72754
+    "pg_confidence": 0.72754
   },
   {
     "doc_id": "cord_044",
@@ -3685,9 +3507,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.92722,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.73778
+    "pg_confidence": 0.73778
   },
   {
     "doc_id": "cord_045",
@@ -3726,9 +3546,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.89561,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.68296
+    "pg_confidence": 0.68296
   },
   {
     "doc_id": "cord_045",
@@ -3766,10 +3584,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.83839,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.71843
+    "pg_status": "accept",
+    "pg_confidence": 0.71843
   },
   {
     "doc_id": "cord_046",
@@ -3808,9 +3624,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_046",
@@ -3848,10 +3662,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.79335,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.64339
+    "pg_status": "accept",
+    "pg_confidence": 0.64339
   },
   {
     "doc_id": "cord_047",
@@ -3890,9 +3702,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.74405,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.39555
+    "pg_confidence": 0.39555
   },
   {
     "doc_id": "cord_047",
@@ -3931,9 +3741,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.536,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.26685
+    "pg_confidence": 0.26685
   },
   {
     "doc_id": "cord_048",
@@ -3972,9 +3780,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.97009,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.72188
+    "pg_confidence": 0.72188
   },
   {
     "doc_id": "cord_048",
@@ -4012,10 +3818,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.93292,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.76855
+    "pg_status": "accept",
+    "pg_confidence": 0.76855
   },
   {
     "doc_id": "cord_049",
@@ -4054,9 +3858,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.91711,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.69298
+    "pg_confidence": 0.69298
   },
   {
     "doc_id": "cord_049",
@@ -4095,9 +3897,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.90244,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.67478
+    "pg_confidence": 0.67478
   },
   {
     "doc_id": "cord_050",
@@ -4136,9 +3936,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_050",
@@ -4176,10 +3974,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.85505,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.69072
+    "pg_status": "accept",
+    "pg_confidence": 0.69072
   },
   {
     "doc_id": "cord_051",
@@ -4218,9 +4014,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.98342,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.76069
+    "pg_confidence": 0.76069
   },
   {
     "doc_id": "cord_051",
@@ -4258,10 +4052,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.94026,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.79187
+    "pg_status": "accept",
+    "pg_confidence": 0.79187
   },
   {
     "doc_id": "cord_052",
@@ -4300,9 +4092,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.91517,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.81612
+    "pg_confidence": 0.81612
   },
   {
     "doc_id": "cord_052",
@@ -4340,10 +4130,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.93438,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.86682
+    "pg_status": "accept",
+    "pg_confidence": 0.86682
   },
   {
     "doc_id": "cord_053",
@@ -4382,9 +4170,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_053",
@@ -4423,9 +4209,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.78781,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.56585
+    "pg_confidence": 0.56585
   },
   {
     "doc_id": "cord_054",
@@ -4464,9 +4248,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_054",
@@ -4505,9 +4287,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.70429,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.50424
+    "pg_confidence": 0.50424
   },
   {
     "doc_id": "cord_055",
@@ -4546,9 +4326,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_055",
@@ -4587,9 +4365,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.83792,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.67481
+    "pg_confidence": 0.67481
   },
   {
     "doc_id": "cord_056",
@@ -4628,9 +4404,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.98548,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.80456
+    "pg_confidence": 0.80456
   },
   {
     "doc_id": "cord_056",
@@ -4668,10 +4442,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.97081,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.86122
+    "pg_status": "accept",
+    "pg_confidence": 0.86122
   },
   {
     "doc_id": "cord_057",
@@ -4710,9 +4482,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.87811,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.64485
+    "pg_confidence": 0.64485
   },
   {
     "doc_id": "cord_057",
@@ -4750,10 +4520,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.91046,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.76458
+    "pg_status": "accept",
+    "pg_confidence": 0.76458
   },
   {
     "doc_id": "cord_058",
@@ -4792,9 +4560,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.9534,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.73967
+    "pg_confidence": 0.73967
   },
   {
     "doc_id": "cord_058",
@@ -4832,10 +4598,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.9184,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.80847
+    "pg_status": "accept",
+    "pg_confidence": 0.80847
   },
   {
     "doc_id": "cord_059",
@@ -4874,9 +4638,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_059",
@@ -4915,9 +4677,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.70504,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.52933
+    "pg_confidence": 0.52933
   },
   {
     "doc_id": "cord_060",
@@ -4956,9 +4716,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_060",
@@ -4996,10 +4754,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.86681,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.69463
+    "pg_status": "accept",
+    "pg_confidence": 0.69463
   },
   {
     "doc_id": "cord_061",
@@ -5038,9 +4794,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.67683,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.53523
+    "pg_confidence": 0.53523
   },
   {
     "doc_id": "cord_061",
@@ -5079,9 +4833,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.32321,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.24276
+    "pg_confidence": 0.24276
   },
   {
     "doc_id": "cord_062",
@@ -5120,9 +4872,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.866,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.67399
+    "pg_confidence": 0.67399
   },
   {
     "doc_id": "cord_062",
@@ -5160,10 +4910,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.81512,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.67871
+    "pg_status": "accept",
+    "pg_confidence": 0.67871
   },
   {
     "doc_id": "cord_063",
@@ -5202,9 +4950,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.58099,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.39342
+    "pg_confidence": 0.39342
   },
   {
     "doc_id": "cord_063",
@@ -5243,9 +4989,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.67673,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.52366
+    "pg_confidence": 0.52366
   },
   {
     "doc_id": "cord_064",
@@ -5284,9 +5028,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_064",
@@ -5325,9 +5067,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.88657,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.69371
+    "pg_confidence": 0.69371
   },
   {
     "doc_id": "cord_065",
@@ -5366,9 +5106,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.70029,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.46781
+    "pg_confidence": 0.46781
   },
   {
     "doc_id": "cord_065",
@@ -5407,9 +5145,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.78206,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.58773
+    "pg_confidence": 0.58773
   },
   {
     "doc_id": "cord_066",
@@ -5448,9 +5184,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_066",
@@ -5489,9 +5223,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.72931,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.54957
+    "pg_confidence": 0.54957
   },
   {
     "doc_id": "cord_067",
@@ -5530,9 +5262,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.93758,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.79627
+    "pg_confidence": 0.79627
   },
   {
     "doc_id": "cord_067",
@@ -5570,10 +5300,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.80082,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.61256
+    "pg_status": "accept",
+    "pg_confidence": 0.61256
   },
   {
     "doc_id": "cord_068",
@@ -5612,9 +5340,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_068",
@@ -5653,9 +5379,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.73428,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.54358
+    "pg_confidence": 0.54358
   },
   {
     "doc_id": "cord_069",
@@ -5694,9 +5418,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.93783,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.66604
+    "pg_confidence": 0.66604
   },
   {
     "doc_id": "cord_069",
@@ -5735,9 +5457,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.94017,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.62998
+    "pg_confidence": 0.62998
   },
   {
     "doc_id": "cord_070",
@@ -5775,10 +5495,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "accept",
-    "pg_confidence": 0.8529,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.63331
+    "pg_status": "send_for_review",
+    "pg_confidence": 0.63331
   },
   {
     "doc_id": "cord_070",
@@ -5817,9 +5535,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.74154,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.5941
+    "pg_confidence": 0.5941
   },
   {
     "doc_id": "cord_071",
@@ -5858,9 +5574,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.6755,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.52787
+    "pg_confidence": 0.52787
   },
   {
     "doc_id": "cord_071",
@@ -5898,10 +5612,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.82175,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.685
+    "pg_status": "accept",
+    "pg_confidence": 0.685
   },
   {
     "doc_id": "cord_072",
@@ -5940,9 +5652,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.94838,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.73901
+    "pg_confidence": 0.73901
   },
   {
     "doc_id": "cord_072",
@@ -5980,10 +5690,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.9482,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.86474
+    "pg_status": "accept",
+    "pg_confidence": 0.86474
   },
   {
     "doc_id": "cord_073",
@@ -6022,9 +5730,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_073",
@@ -6063,9 +5769,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.80685,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.59364
+    "pg_confidence": 0.59364
   },
   {
     "doc_id": "cord_074",
@@ -6104,9 +5808,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.83387,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.68528
+    "pg_confidence": 0.68528
   },
   {
     "doc_id": "cord_074",
@@ -6145,9 +5847,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.91644,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.83797
+    "pg_confidence": 0.83797
   },
   {
     "doc_id": "cord_075",
@@ -6185,10 +5885,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "accept",
-    "pg_confidence": 0.87262,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.6731
+    "pg_status": "send_for_review",
+    "pg_confidence": 0.6731
   },
   {
     "doc_id": "cord_075",
@@ -6226,10 +5924,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.89161,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.74653
+    "pg_status": "accept",
+    "pg_confidence": 0.74653
   },
   {
     "doc_id": "cord_076",
@@ -6268,9 +5964,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_076",
@@ -6308,10 +6002,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.87451,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.73447
+    "pg_status": "accept",
+    "pg_confidence": 0.73447
   },
   {
     "doc_id": "cord_077",
@@ -6350,9 +6042,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.90968,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.74941
+    "pg_confidence": 0.74941
   },
   {
     "doc_id": "cord_077",
@@ -6390,10 +6080,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.89041,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.80566
+    "pg_status": "accept",
+    "pg_confidence": 0.80566
   },
   {
     "doc_id": "cord_078",
@@ -6432,9 +6120,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.60605,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.3795
+    "pg_confidence": 0.3795
   },
   {
     "doc_id": "cord_078",
@@ -6473,9 +6159,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.68712,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.45916
+    "pg_confidence": 0.45916
   },
   {
     "doc_id": "cord_079",
@@ -6514,9 +6198,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.90079,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.78945
+    "pg_confidence": 0.78945
   },
   {
     "doc_id": "cord_079",
@@ -6555,9 +6237,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.97259,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.86336
+    "pg_confidence": 0.86336
   },
   {
     "doc_id": "cord_080",
@@ -6596,9 +6276,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_080",
@@ -6637,9 +6315,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.66836,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.49546
+    "pg_confidence": 0.49546
   },
   {
     "doc_id": "cord_081",
@@ -6678,9 +6354,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.85777,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.70277
+    "pg_confidence": 0.70277
   },
   {
     "doc_id": "cord_081",
@@ -6718,10 +6392,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.81092,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.72986
+    "pg_status": "accept",
+    "pg_confidence": 0.72986
   },
   {
     "doc_id": "cord_082",
@@ -6760,9 +6432,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_082",
@@ -6801,9 +6471,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.77433,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.56782
+    "pg_confidence": 0.56782
   },
   {
     "doc_id": "cord_083",
@@ -6842,9 +6510,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.96426,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.7311
+    "pg_confidence": 0.7311
   },
   {
     "doc_id": "cord_083",
@@ -6882,10 +6548,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.92643,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.79668
+    "pg_status": "accept",
+    "pg_confidence": 0.79668
   },
   {
     "doc_id": "cord_084",
@@ -6924,9 +6588,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.89017,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.71996
+    "pg_confidence": 0.71996
   },
   {
     "doc_id": "cord_084",
@@ -6965,9 +6627,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.96964,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.8106
+    "pg_confidence": 0.8106
   },
   {
     "doc_id": "cord_085",
@@ -7006,9 +6666,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.93149,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.68475
+    "pg_confidence": 0.68475
   },
   {
     "doc_id": "cord_085",
@@ -7047,9 +6705,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.82646,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.65329
+    "pg_confidence": 0.65329
   },
   {
     "doc_id": "cord_086",
@@ -7088,9 +6744,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.99222,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.79888
+    "pg_confidence": 0.79888
   },
   {
     "doc_id": "cord_086",
@@ -7128,10 +6782,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.9737,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.86763
+    "pg_status": "accept",
+    "pg_confidence": 0.86763
   },
   {
     "doc_id": "cord_087",
@@ -7170,9 +6822,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.87677,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.71608
+    "pg_confidence": 0.71608
   },
   {
     "doc_id": "cord_087",
@@ -7210,10 +6860,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.93795,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.76935
+    "pg_status": "accept",
+    "pg_confidence": 0.76935
   },
   {
     "doc_id": "cord_088",
@@ -7252,9 +6900,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.93179,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.75518
+    "pg_confidence": 0.75518
   },
   {
     "doc_id": "cord_088",
@@ -7292,10 +6938,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.85609,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.73088
+    "pg_status": "accept",
+    "pg_confidence": 0.73088
   },
   {
     "doc_id": "cord_089",
@@ -7334,9 +6978,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_089",
@@ -7375,9 +7017,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.61056,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.55726
+    "pg_confidence": 0.55726
   },
   {
     "doc_id": "cord_090",
@@ -7416,9 +7056,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_090",
@@ -7456,10 +7094,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.83888,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.71267
+    "pg_status": "accept",
+    "pg_confidence": 0.71267
   },
   {
     "doc_id": "cord_091",
@@ -7498,9 +7134,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.96595,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.73653
+    "pg_confidence": 0.73653
   },
   {
     "doc_id": "cord_091",
@@ -7538,10 +7172,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.9646,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.81817
+    "pg_status": "accept",
+    "pg_confidence": 0.81817
   },
   {
     "doc_id": "cord_092",
@@ -7580,9 +7212,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.68873,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.45511
+    "pg_confidence": 0.45511
   },
   {
     "doc_id": "cord_092",
@@ -7621,9 +7251,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.72666,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.52831
+    "pg_confidence": 0.52831
   },
   {
     "doc_id": "cord_093",
@@ -7662,9 +7290,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.97103,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.70466
+    "pg_confidence": 0.70466
   },
   {
     "doc_id": "cord_093",
@@ -7702,10 +7328,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.92109,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.74213
+    "pg_status": "accept",
+    "pg_confidence": 0.74213
   },
   {
     "doc_id": "cord_094",
@@ -7744,9 +7368,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.8902,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.65187
+    "pg_confidence": 0.65187
   },
   {
     "doc_id": "cord_094",
@@ -7785,9 +7407,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.94447,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.79395
+    "pg_confidence": 0.79395
   },
   {
     "doc_id": "cord_095",
@@ -7826,9 +7446,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.76753,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.53482
+    "pg_confidence": 0.53482
   },
   {
     "doc_id": "cord_095",
@@ -7867,9 +7485,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.77007,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.65323
+    "pg_confidence": 0.65323
   },
   {
     "doc_id": "cord_096",
@@ -7908,9 +7524,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.99048,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.78661
+    "pg_confidence": 0.78661
   },
   {
     "doc_id": "cord_096",
@@ -7948,10 +7562,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.96637,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.824
+    "pg_status": "accept",
+    "pg_confidence": 0.824
   },
   {
     "doc_id": "cord_097",
@@ -7990,9 +7602,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_097",
@@ -8030,10 +7640,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.89157,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.76917
+    "pg_status": "accept",
+    "pg_confidence": 0.76917
   },
   {
     "doc_id": "cord_098",
@@ -8072,9 +7680,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_098",
@@ -8113,9 +7719,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.79726,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.67278
+    "pg_confidence": 0.67278
   },
   {
     "doc_id": "cord_099",
@@ -8154,9 +7758,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.90904,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.69964
+    "pg_confidence": 0.69964
   },
   {
     "doc_id": "cord_099",
@@ -8195,9 +7797,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.93424,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.85094
+    "pg_confidence": 0.85094
   },
   {
     "doc_id": "cord_100",
@@ -8235,10 +7835,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "accept",
-    "pg_confidence": 0.80004,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.5801
+    "pg_status": "send_for_review",
+    "pg_confidence": 0.5801
   },
   {
     "doc_id": "cord_100",
@@ -8277,9 +7875,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.83259,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.60446
+    "pg_confidence": 0.60446
   },
   {
     "doc_id": "cord_101",
@@ -8318,9 +7914,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_101",
@@ -8358,10 +7952,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.72946,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.61119
+    "pg_status": "accept",
+    "pg_confidence": 0.61119
   },
   {
     "doc_id": "cord_102",
@@ -8400,9 +7992,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_102",
@@ -8441,9 +8031,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.70028,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.3581
+    "pg_confidence": 0.3581
   },
   {
     "doc_id": "cord_103",
@@ -8482,9 +8070,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.89888,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.73241
+    "pg_confidence": 0.73241
   },
   {
     "doc_id": "cord_103",
@@ -8522,10 +8108,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.94022,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.83752
+    "pg_status": "accept",
+    "pg_confidence": 0.83752
   },
   {
     "doc_id": "cord_104",
@@ -8564,9 +8148,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_104",
@@ -8605,9 +8187,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.60313,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.39072
+    "pg_confidence": 0.39072
   },
   {
     "doc_id": "cord_105",
@@ -8646,9 +8226,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.72373,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.50882
+    "pg_confidence": 0.50882
   },
   {
     "doc_id": "cord_105",
@@ -8687,9 +8265,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.72267,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.56544
+    "pg_confidence": 0.56544
   },
   {
     "doc_id": "cord_106",
@@ -8728,9 +8304,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_106",
@@ -8768,10 +8342,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.9011,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.71705
+    "pg_status": "accept",
+    "pg_confidence": 0.71705
   },
   {
     "doc_id": "cord_107",
@@ -8810,9 +8382,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.47987,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.46554
+    "pg_confidence": 0.46554
   },
   {
     "doc_id": "cord_107",
@@ -8850,10 +8420,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.79596,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.61583
+    "pg_status": "accept",
+    "pg_confidence": 0.61583
   },
   {
     "doc_id": "cord_108",
@@ -8892,9 +8460,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.85712,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.7294
+    "pg_confidence": 0.7294
   },
   {
     "doc_id": "cord_108",
@@ -8932,10 +8498,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.89002,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.77499
+    "pg_status": "accept",
+    "pg_confidence": 0.77499
   },
   {
     "doc_id": "cord_109",
@@ -8974,9 +8538,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.68905,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.50928
+    "pg_confidence": 0.50928
   },
   {
     "doc_id": "cord_109",
@@ -9015,9 +8577,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.35544,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.30202
+    "pg_confidence": 0.30202
   },
   {
     "doc_id": "cord_110",
@@ -9056,9 +8616,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.94297,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.69819
+    "pg_confidence": 0.69819
   },
   {
     "doc_id": "cord_110",
@@ -9097,9 +8655,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.92754,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.80614
+    "pg_confidence": 0.80614
   },
   {
     "doc_id": "cord_111",
@@ -9138,9 +8694,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_111",
@@ -9178,10 +8732,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.86093,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.71606
+    "pg_status": "accept",
+    "pg_confidence": 0.71606
   },
   {
     "doc_id": "cord_112",
@@ -9220,9 +8772,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_112",
@@ -9261,9 +8811,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.70629,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.42977
+    "pg_confidence": 0.42977
   },
   {
     "doc_id": "cord_113",
@@ -9302,9 +8850,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_113",
@@ -9343,9 +8889,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.47478,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.3423
+    "pg_confidence": 0.3423
   },
   {
     "doc_id": "cord_114",
@@ -9384,9 +8928,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.91653,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.67826
+    "pg_confidence": 0.67826
   },
   {
     "doc_id": "cord_114",
@@ -9425,9 +8967,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.94806,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.65539
+    "pg_confidence": 0.65539
   },
   {
     "doc_id": "cord_115",
@@ -9466,9 +9006,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_115",
@@ -9507,9 +9045,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.82707,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.61199
+    "pg_confidence": 0.61199
   },
   {
     "doc_id": "cord_116",
@@ -9548,9 +9084,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.97551,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.74352
+    "pg_confidence": 0.74352
   },
   {
     "doc_id": "cord_116",
@@ -9588,10 +9122,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.95455,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.81448
+    "pg_status": "accept",
+    "pg_confidence": 0.81448
   },
   {
     "doc_id": "cord_117",
@@ -9630,9 +9162,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.93442,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.72099
+    "pg_confidence": 0.72099
   },
   {
     "doc_id": "cord_117",
@@ -9670,10 +9200,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.92836,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.70778
+    "pg_status": "accept",
+    "pg_confidence": 0.70778
   },
   {
     "doc_id": "cord_118",
@@ -9712,9 +9240,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.71503,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.56178
+    "pg_confidence": 0.56178
   },
   {
     "doc_id": "cord_118",
@@ -9753,9 +9279,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.70681,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.46968
+    "pg_confidence": 0.46968
   },
   {
     "doc_id": "cord_119",
@@ -9794,9 +9318,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_119",
@@ -9835,9 +9357,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.67385,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.53805
+    "pg_confidence": 0.53805
   },
   {
     "doc_id": "cord_120",
@@ -9876,9 +9396,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.91654,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.70847
+    "pg_confidence": 0.70847
   },
   {
     "doc_id": "cord_120",
@@ -9917,9 +9435,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.8102,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.47136
+    "pg_confidence": 0.47136
   },
   {
     "doc_id": "cord_121",
@@ -9958,9 +9474,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_121",
@@ -9998,10 +9512,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.87919,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.57898
+    "pg_status": "accept",
+    "pg_confidence": 0.57898
   },
   {
     "doc_id": "cord_122",
@@ -10040,9 +9552,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_122",
@@ -10080,10 +9590,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.93797,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.63576
+    "pg_status": "accept",
+    "pg_confidence": 0.63576
   },
   {
     "doc_id": "cord_123",
@@ -10122,9 +9630,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_123",
@@ -10162,10 +9668,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.8481,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.67851
+    "pg_status": "accept",
+    "pg_confidence": 0.67851
   },
   {
     "doc_id": "cord_124",
@@ -10204,9 +9708,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_124",
@@ -10244,10 +9746,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.75591,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.58823
+    "pg_status": "accept",
+    "pg_confidence": 0.58823
   },
   {
     "doc_id": "cord_125",
@@ -10286,9 +9786,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_125",
@@ -10326,10 +9824,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.86488,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.68533
+    "pg_status": "accept",
+    "pg_confidence": 0.68533
   },
   {
     "doc_id": "cord_126",
@@ -10368,9 +9864,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_126",
@@ -10408,10 +9902,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.68359,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.57671
+    "pg_status": "accept",
+    "pg_confidence": 0.57671
   },
   {
     "doc_id": "cord_127",
@@ -10450,9 +9942,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.89855,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.72689
+    "pg_confidence": 0.72689
   },
   {
     "doc_id": "cord_127",
@@ -10490,10 +9980,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.91543,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.83429
+    "pg_status": "accept",
+    "pg_confidence": 0.83429
   },
   {
     "doc_id": "cord_128",
@@ -10532,9 +10020,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.96506,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.79372
+    "pg_confidence": 0.79372
   },
   {
     "doc_id": "cord_128",
@@ -10572,10 +10058,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.8762,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.80379
+    "pg_status": "accept",
+    "pg_confidence": 0.80379
   },
   {
     "doc_id": "cord_129",
@@ -10614,9 +10098,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.88285,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.66036
+    "pg_confidence": 0.66036
   },
   {
     "doc_id": "cord_129",
@@ -10655,9 +10137,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.85053,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.69801
+    "pg_confidence": 0.69801
   },
   {
     "doc_id": "cord_130",
@@ -10695,10 +10175,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "accept",
-    "pg_confidence": 0.91211,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.662
+    "pg_status": "send_for_review",
+    "pg_confidence": 0.662
   },
   {
     "doc_id": "cord_130",
@@ -10737,9 +10215,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.84169,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.62954
+    "pg_confidence": 0.62954
   },
   {
     "doc_id": "cord_131",
@@ -10778,9 +10254,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.87254,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.64423
+    "pg_confidence": 0.64423
   },
   {
     "doc_id": "cord_131",
@@ -10818,10 +10292,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.78817,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.66745
+    "pg_status": "accept",
+    "pg_confidence": 0.66745
   },
   {
     "doc_id": "cord_132",
@@ -10860,9 +10332,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.85595,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.71716
+    "pg_confidence": 0.71716
   },
   {
     "doc_id": "cord_132",
@@ -10900,10 +10370,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.90564,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.85748
+    "pg_status": "accept",
+    "pg_confidence": 0.85748
   },
   {
     "doc_id": "cord_133",
@@ -10941,10 +10409,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "accept",
-    "pg_confidence": 0.92789,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.64938
+    "pg_status": "send_for_review",
+    "pg_confidence": 0.64938
   },
   {
     "doc_id": "cord_133",
@@ -10983,9 +10449,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.78637,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.64386
+    "pg_confidence": 0.64386
   },
   {
     "doc_id": "cord_134",
@@ -11024,9 +10488,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.57512,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.51229
+    "pg_confidence": 0.51229
   },
   {
     "doc_id": "cord_134",
@@ -11065,9 +10527,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.61528,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.45503
+    "pg_confidence": 0.45503
   },
   {
     "doc_id": "cord_135",
@@ -11106,9 +10566,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_135",
@@ -11147,9 +10605,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.55605,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.3005
+    "pg_confidence": 0.3005
   },
   {
     "doc_id": "cord_136",
@@ -11188,9 +10644,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_136",
@@ -11229,9 +10683,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.23948,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.27446
+    "pg_confidence": 0.27446
   },
   {
     "doc_id": "cord_137",
@@ -11270,9 +10722,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_137",
@@ -11310,10 +10760,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.83589,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.70292
+    "pg_status": "accept",
+    "pg_confidence": 0.70292
   },
   {
     "doc_id": "cord_138",
@@ -11352,9 +10800,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_138",
@@ -11393,9 +10839,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.71691,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.51398
+    "pg_confidence": 0.51398
   },
   {
     "doc_id": "cord_139",
@@ -11434,9 +10878,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_139",
@@ -11475,9 +10917,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.52321,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.27352
+    "pg_confidence": 0.27352
   },
   {
     "doc_id": "cord_140",
@@ -11516,9 +10956,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_140",
@@ -11557,9 +10995,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.63647,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.46577
+    "pg_confidence": 0.46577
   },
   {
     "doc_id": "cord_141",
@@ -11598,9 +11034,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.78179,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.67487
+    "pg_confidence": 0.67487
   },
   {
     "doc_id": "cord_141",
@@ -11638,10 +11072,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.9342,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.79777
+    "pg_status": "accept",
+    "pg_confidence": 0.79777
   },
   {
     "doc_id": "cord_142",
@@ -11679,10 +11111,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "accept",
-    "pg_confidence": 0.79308,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.5222
+    "pg_status": "send_for_review",
+    "pg_confidence": 0.5222
   },
   {
     "doc_id": "cord_142",
@@ -11721,9 +11151,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.37396,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.24987
+    "pg_confidence": 0.24987
   },
   {
     "doc_id": "cord_143",
@@ -11761,10 +11189,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "accept",
-    "pg_confidence": 0.86723,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.59371
+    "pg_status": "send_for_review",
+    "pg_confidence": 0.59371
   },
   {
     "doc_id": "cord_143",
@@ -11802,10 +11228,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.87835,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.68598
+    "pg_status": "accept",
+    "pg_confidence": 0.68598
   },
   {
     "doc_id": "cord_144",
@@ -11844,9 +11268,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_144",
@@ -11885,9 +11307,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.9242,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.67851
+    "pg_confidence": 0.67851
   },
   {
     "doc_id": "cord_145",
@@ -11926,9 +11346,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_145",
@@ -11966,10 +11384,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.90249,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.75753
+    "pg_status": "accept",
+    "pg_confidence": 0.75753
   },
   {
     "doc_id": "cord_146",
@@ -12008,9 +11424,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_146",
@@ -12048,10 +11462,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.91199,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.72883
+    "pg_status": "accept",
+    "pg_confidence": 0.72883
   },
   {
     "doc_id": "cord_147",
@@ -12090,9 +11502,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_147",
@@ -12130,10 +11540,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.94468,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.82943
+    "pg_status": "accept",
+    "pg_confidence": 0.82943
   },
   {
     "doc_id": "cord_148",
@@ -12171,10 +11579,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "accept",
-    "pg_confidence": 0.8792,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.6553
+    "pg_status": "send_for_review",
+    "pg_confidence": 0.6553
   },
   {
     "doc_id": "cord_148",
@@ -12213,9 +11619,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.68437,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.47829
+    "pg_confidence": 0.47829
   },
   {
     "doc_id": "cord_149",
@@ -12254,9 +11658,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.63442,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.4929
+    "pg_confidence": 0.4929
   },
   {
     "doc_id": "cord_149",
@@ -12295,9 +11697,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.60549,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.36181
+    "pg_confidence": 0.36181
   },
   {
     "doc_id": "cord_150",
@@ -12335,10 +11735,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "accept",
-    "pg_confidence": 0.88081,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.65197
+    "pg_status": "send_for_review",
+    "pg_confidence": 0.65197
   },
   {
     "doc_id": "cord_150",
@@ -12377,9 +11775,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.78101,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.59492
+    "pg_confidence": 0.59492
   },
   {
     "doc_id": "cord_151",
@@ -12418,9 +11814,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_151",
@@ -12459,9 +11853,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.76241,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.54689
+    "pg_confidence": 0.54689
   },
   {
     "doc_id": "cord_152",
@@ -12500,9 +11892,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.7789,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.6513
+    "pg_confidence": 0.6513
   },
   {
     "doc_id": "cord_152",
@@ -12540,10 +11930,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.89573,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.84775
+    "pg_status": "accept",
+    "pg_confidence": 0.84775
   },
   {
     "doc_id": "cord_153",
@@ -12582,9 +11970,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.96329,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.68582
+    "pg_confidence": 0.68582
   },
   {
     "doc_id": "cord_153",
@@ -12622,10 +12008,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.91755,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.75931
+    "pg_status": "accept",
+    "pg_confidence": 0.75931
   },
   {
     "doc_id": "cord_154",
@@ -12664,9 +12048,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.9023,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.75164
+    "pg_confidence": 0.75164
   },
   {
     "doc_id": "cord_154",
@@ -12705,9 +12087,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.95721,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.85581
+    "pg_confidence": 0.85581
   },
   {
     "doc_id": "cord_155",
@@ -12746,9 +12126,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_155",
@@ -12787,9 +12165,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.76308,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.46268
+    "pg_confidence": 0.46268
   },
   {
     "doc_id": "cord_156",
@@ -12828,9 +12204,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.95396,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.69381
+    "pg_confidence": 0.69381
   },
   {
     "doc_id": "cord_156",
@@ -12869,9 +12243,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.76183,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.46422
+    "pg_confidence": 0.46422
   },
   {
     "doc_id": "cord_157",
@@ -12910,9 +12282,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_157",
@@ -12951,9 +12321,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.62594,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.47352
+    "pg_confidence": 0.47352
   },
   {
     "doc_id": "cord_158",
@@ -12991,10 +12359,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "accept",
-    "pg_confidence": 0.95222,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.6609
+    "pg_status": "send_for_review",
+    "pg_confidence": 0.6609
   },
   {
     "doc_id": "cord_158",
@@ -13033,9 +12399,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.82382,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.55381
+    "pg_confidence": 0.55381
   },
   {
     "doc_id": "cord_159",
@@ -13074,9 +12438,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.70065,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.5314
+    "pg_confidence": 0.5314
   },
   {
     "doc_id": "cord_159",
@@ -13115,9 +12477,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.71161,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.47332
+    "pg_confidence": 0.47332
   },
   {
     "doc_id": "cord_160",
@@ -13156,9 +12516,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.89703,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.74197
+    "pg_confidence": 0.74197
   },
   {
     "doc_id": "cord_160",
@@ -13197,9 +12555,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.94629,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.82989
+    "pg_confidence": 0.82989
   },
   {
     "doc_id": "cord_161",
@@ -13238,9 +12594,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.93186,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.71795
+    "pg_confidence": 0.71795
   },
   {
     "doc_id": "cord_161",
@@ -13278,10 +12632,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.96179,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.80769
+    "pg_status": "accept",
+    "pg_confidence": 0.80769
   },
   {
     "doc_id": "cord_162",
@@ -13320,9 +12672,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_162",
@@ -13360,10 +12710,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.82642,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.64093
+    "pg_status": "accept",
+    "pg_confidence": 0.64093
   },
   {
     "doc_id": "cord_163",
@@ -13402,9 +12750,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.94114,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.76169
+    "pg_confidence": 0.76169
   },
   {
     "doc_id": "cord_163",
@@ -13442,10 +12788,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.90818,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.80355
+    "pg_status": "accept",
+    "pg_confidence": 0.80355
   },
   {
     "doc_id": "cord_164",
@@ -13484,9 +12828,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_164",
@@ -13524,10 +12866,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.81471,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.58768
+    "pg_status": "accept",
+    "pg_confidence": 0.58768
   },
   {
     "doc_id": "cord_165",
@@ -13566,9 +12906,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.86851,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.77239
+    "pg_confidence": 0.77239
   },
   {
     "doc_id": "cord_165",
@@ -13607,9 +12945,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.90458,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.83336
+    "pg_confidence": 0.83336
   },
   {
     "doc_id": "cord_166",
@@ -13648,9 +12984,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.95104,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.71097
+    "pg_confidence": 0.71097
   },
   {
     "doc_id": "cord_166",
@@ -13688,10 +13022,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.72875,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.61937
+    "pg_status": "accept",
+    "pg_confidence": 0.61937
   },
   {
     "doc_id": "cord_167",
@@ -13730,9 +13062,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_167",
@@ -13770,10 +13100,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.83454,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.61501
+    "pg_status": "accept",
+    "pg_confidence": 0.61501
   },
   {
     "doc_id": "cord_168",
@@ -13812,9 +13140,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_168",
@@ -13853,9 +13179,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.77295,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.5854
+    "pg_confidence": 0.5854
   },
   {
     "doc_id": "cord_169",
@@ -13894,9 +13218,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_169",
@@ -13935,9 +13257,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.9531,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.73458
+    "pg_confidence": 0.73458
   },
   {
     "doc_id": "cord_170",
@@ -13976,9 +13296,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.91442,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.739
+    "pg_confidence": 0.739
   },
   {
     "doc_id": "cord_170",
@@ -14016,10 +13334,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.89196,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.754
+    "pg_status": "accept",
+    "pg_confidence": 0.754
   },
   {
     "doc_id": "cord_171",
@@ -14058,9 +13374,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.77457,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.62897
+    "pg_confidence": 0.62897
   },
   {
     "doc_id": "cord_171",
@@ -14099,9 +13413,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.14407,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.22763
+    "pg_confidence": 0.22763
   },
   {
     "doc_id": "cord_172",
@@ -14140,9 +13452,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.8205,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.60778
+    "pg_confidence": 0.60778
   },
   {
     "doc_id": "cord_172",
@@ -14180,10 +13490,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.85579,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.7486
+    "pg_status": "accept",
+    "pg_confidence": 0.7486
   },
   {
     "doc_id": "cord_173",
@@ -14222,9 +13530,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_173",
@@ -14263,9 +13569,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.70002,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.55467
+    "pg_confidence": 0.55467
   },
   {
     "doc_id": "cord_174",
@@ -14303,10 +13607,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "accept",
-    "pg_confidence": 0.80469,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.57069
+    "pg_status": "send_for_review",
+    "pg_confidence": 0.57069
   },
   {
     "doc_id": "cord_174",
@@ -14345,9 +13647,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.73605,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.53228
+    "pg_confidence": 0.53228
   },
   {
     "doc_id": "cord_175",
@@ -14385,10 +13685,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "accept",
-    "pg_confidence": 0.87208,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.66144
+    "pg_status": "send_for_review",
+    "pg_confidence": 0.66144
   },
   {
     "doc_id": "cord_175",
@@ -14427,9 +13725,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.77935,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.64406
+    "pg_confidence": 0.64406
   },
   {
     "doc_id": "cord_176",
@@ -14468,9 +13764,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_176",
@@ -14508,10 +13802,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.71383,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.58412
+    "pg_status": "accept",
+    "pg_confidence": 0.58412
   },
   {
     "doc_id": "cord_177",
@@ -14550,9 +13842,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.87224,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.68288
+    "pg_confidence": 0.68288
   },
   {
     "doc_id": "cord_177",
@@ -14590,10 +13880,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.89519,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.78664
+    "pg_status": "accept",
+    "pg_confidence": 0.78664
   },
   {
     "doc_id": "cord_178",
@@ -14632,9 +13920,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_178",
@@ -14673,9 +13959,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.89298,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.6561
+    "pg_confidence": 0.6561
   },
   {
     "doc_id": "cord_179",
@@ -14714,9 +13998,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_179",
@@ -14755,9 +14037,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.70013,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.55765
+    "pg_confidence": 0.55765
   },
   {
     "doc_id": "cord_180",
@@ -14795,10 +14075,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "accept",
-    "pg_confidence": 0.8117,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.56585
+    "pg_status": "send_for_review",
+    "pg_confidence": 0.56585
   },
   {
     "doc_id": "cord_180",
@@ -14837,9 +14115,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.92399,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.76399
+    "pg_confidence": 0.76399
   },
   {
     "doc_id": "cord_181",
@@ -14878,9 +14154,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_181",
@@ -14918,10 +14192,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.86693,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.68745
+    "pg_status": "accept",
+    "pg_confidence": 0.68745
   },
   {
     "doc_id": "cord_182",
@@ -14960,9 +14232,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.84052,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.6539
+    "pg_confidence": 0.6539
   },
   {
     "doc_id": "cord_182",
@@ -15000,10 +14270,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.92007,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.79681
+    "pg_status": "accept",
+    "pg_confidence": 0.79681
   },
   {
     "doc_id": "cord_183",
@@ -15042,9 +14310,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.63465,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.49881
+    "pg_confidence": 0.49881
   },
   {
     "doc_id": "cord_183",
@@ -15083,9 +14349,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.71593,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.59918
+    "pg_confidence": 0.59918
   },
   {
     "doc_id": "cord_184",
@@ -15124,9 +14388,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.89819,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.69177
+    "pg_confidence": 0.69177
   },
   {
     "doc_id": "cord_184",
@@ -15165,9 +14427,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.95921,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.82835
+    "pg_confidence": 0.82835
   },
   {
     "doc_id": "cord_185",
@@ -15205,10 +14465,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "accept",
-    "pg_confidence": 0.82081,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.56234
+    "pg_status": "send_for_review",
+    "pg_confidence": 0.56234
   },
   {
     "doc_id": "cord_185",
@@ -15247,9 +14505,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.78661,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.65426
+    "pg_confidence": 0.65426
   },
   {
     "doc_id": "cord_186",
@@ -15288,9 +14544,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.80795,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.6132
+    "pg_confidence": 0.6132
   },
   {
     "doc_id": "cord_186",
@@ -15329,9 +14583,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.39575,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.39496
+    "pg_confidence": 0.39496
   },
   {
     "doc_id": "cord_187",
@@ -15370,9 +14622,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.8601,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.61329
+    "pg_confidence": 0.61329
   },
   {
     "doc_id": "cord_187",
@@ -15410,10 +14660,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.82957,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.62954
+    "pg_status": "accept",
+    "pg_confidence": 0.62954
   },
   {
     "doc_id": "cord_188",
@@ -15452,9 +14700,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.87176,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.79701
+    "pg_confidence": 0.79701
   },
   {
     "doc_id": "cord_188",
@@ -15492,10 +14738,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.95114,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.85299
+    "pg_status": "accept",
+    "pg_confidence": 0.85299
   },
   {
     "doc_id": "cord_189",
@@ -15534,9 +14778,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_189",
@@ -15575,9 +14817,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.76111,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.48963
+    "pg_confidence": 0.48963
   },
   {
     "doc_id": "cord_190",
@@ -15616,9 +14856,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.89848,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.74137
+    "pg_confidence": 0.74137
   },
   {
     "doc_id": "cord_190",
@@ -15657,9 +14895,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.91224,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.80954
+    "pg_confidence": 0.80954
   },
   {
     "doc_id": "cord_191",
@@ -15698,9 +14934,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_191",
@@ -15739,9 +14973,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.56267,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.39542
+    "pg_confidence": 0.39542
   },
   {
     "doc_id": "cord_192",
@@ -15780,9 +15012,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_192",
@@ -15820,10 +15050,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.91607,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.67195
+    "pg_status": "accept",
+    "pg_confidence": 0.67195
   },
   {
     "doc_id": "cord_193",
@@ -15862,9 +15090,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.97234,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.75484
+    "pg_confidence": 0.75484
   },
   {
     "doc_id": "cord_193",
@@ -15902,10 +15128,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.91289,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.7834
+    "pg_status": "accept",
+    "pg_confidence": 0.7834
   },
   {
     "doc_id": "cord_194",
@@ -15944,9 +15168,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.95215,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.74123
+    "pg_confidence": 0.74123
   },
   {
     "doc_id": "cord_194",
@@ -15985,9 +15207,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.91075,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.80507
+    "pg_confidence": 0.80507
   },
   {
     "doc_id": "cord_195",
@@ -16026,9 +15246,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_195",
@@ -16067,9 +15285,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.56204,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.40939
+    "pg_confidence": 0.40939
   },
   {
     "doc_id": "cord_196",
@@ -16108,9 +15324,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_196",
@@ -16149,9 +15363,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.70126,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.53609
+    "pg_confidence": 0.53609
   },
   {
     "doc_id": "cord_197",
@@ -16190,9 +15402,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_197",
@@ -16230,10 +15440,8 @@
       "focal_isolation": 0.0,
       "peer_ambiguity": 0.0
     },
-    "pg_status": "send_for_review",
-    "pg_confidence": 0.84193,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.74893
+    "pg_status": "accept",
+    "pg_confidence": 0.74893
   },
   {
     "doc_id": "cord_198",
@@ -16272,9 +15480,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "abstain",
-    "pg_confidence": 0.0,
-    "pg_v5_status": "abstain",
-    "pg_v5_confidence": 0.0
+    "pg_confidence": 0.0
   },
   {
     "doc_id": "cord_198",
@@ -16313,9 +15519,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "send_for_review",
-    "pg_confidence": 0.82269,
-    "pg_v5_status": "send_for_review",
-    "pg_v5_confidence": 0.62018
+    "pg_confidence": 0.62018
   },
   {
     "doc_id": "cord_199",
@@ -16354,9 +15558,7 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.82071,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.6449
+    "pg_confidence": 0.6449
   },
   {
     "doc_id": "cord_199",
@@ -16395,8 +15597,6 @@
       "peer_ambiguity": 0.0
     },
     "pg_status": "accept",
-    "pg_confidence": 0.90037,
-    "pg_v5_status": "accept",
-    "pg_v5_confidence": 0.76353
+    "pg_confidence": 0.76353
   }
 ]

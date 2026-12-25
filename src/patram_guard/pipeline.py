@@ -1,4 +1,4 @@
-"""PatramGuard v4 Grandmaster cascade returning strict tri-state decisions.
+"""PatramGuard selective-prediction cascade returning strict tri-state decisions.
 
 Combines:
 - Visual triage (p0.5/p99.5 true ink contrast + Hough skew) + VLM-safe soft CLAHE restoration
@@ -102,7 +102,7 @@ def _bottom_audit_crop(image: Image.Image, start_frac: float = 0.52) -> Image.Im
 
 
 class PatramGuardPipeline:
-    """Grandmaster V4 selective-prediction cascade wrapping Patram 1.5."""
+    """Selective-prediction cascade wrapping Patram 1.5."""
 
     def __init__(
         self,

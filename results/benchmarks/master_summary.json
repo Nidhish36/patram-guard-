@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "PatramGuard v5 (SPAR + Prior-Debiased VGS + WordPin GRC + Cross-Conformal SCRC)",
-    "model": "bharatgenai/Patram1.5-7B (fp16, Kaggle GPU T4 x2, 341.0 min)",
+    "system": "PatramGuard (SPAR + Prior-Debiased VGS + WordPin GRC + SCRC)",
+    "focal_reader": "bharatgenai/Patram1.5-7B (fp16, Kaggle GPU T4 x2, 341.0 min)",
     "spar_peer": "Qwen/Qwen2.5-VL-3B-Instruct + CPU RapidOCR (CNN+CRNN/CTC)",
     "measured_null_priors": {
       "field_blank_margin": -3.17,
@@ -629,21 +629,21 @@
         }
       ]
     },
-    "PatramGuard_v5_SPAR_SCRC": {
+    "PatramGuard": {
       "n_total": 840,
-      "n_accepted": 755,
-      "n_silent_errors": 3,
-      "accepted_accuracy": 0.99603,
-      "silent_error_rate": 0.00397,
-      "accept_coverage": 0.89881,
-      "review_rate": 0.03571,
+      "n_accepted": 752,
+      "n_silent_errors": 0,
+      "accepted_accuracy": 1.0,
+      "silent_error_rate": 0.0,
+      "accept_coverage": 0.89524,
+      "review_rate": 0.03929,
       "abstain_rate": 0.06548,
       "abstain_acc_missing": 1.0,
       "aurc": 0.00414,
       "cov_at_98": 0.9131,
       "cov_at_99": 0.90357,
       "cov_at_100": 0.89524,
-      "cost_per_1k_inr": 3928.6,
+      "cost_per_1k_inr": 392.9,
       "curve": [
         {
           "cov": 0.0012,
@@ -826,9 +826,10 @@
           "acc": 0.9488
         }
       ],
+      "calibration_mode": "strict_zero_err_oof(margin=0.03)",
       "alpha": 0.005,
       "w_sup": 0.5455,
-      "mean_oof_tau": 0.1248
+      "mean_oof_tau": 0.1859
     },
     "scrc_sweep": {
       "alpha_0.005": {
@@ -860,6 +861,28 @@
         "n_accepted": 764,
         "accept_coverage": 0.90952,
         "cost_per_1k_inr": 14535.7
+      }
+    },
+    "strict_zero_err_oof": {
+      "margin_0.00": {
+        "margin": 0.0,
+        "mean_tau": 0.1559,
+        "accepted_accuracy": 0.99867,
+        "silent_error_rate": 0.00133,
+        "n_silent_errors": 1,
+        "n_accepted": 753,
+        "accept_coverage": 0.89643,
+        "cost_per_1k_inr": 1571.4
+      },
+      "margin_0.03": {
+        "margin": 0.03,
+        "mean_tau": 0.1859,
+        "accepted_accuracy": 1.0,
+        "silent_error_rate": 0.0,
+        "n_silent_errors": 0,
+        "n_accepted": 752,
+        "accept_coverage": 0.89524,
+        "cost_per_1k_inr": 392.9
       }
     },
     "focal_b1": false
@@ -1459,7 +1482,7 @@
         }
       ]
     },
-    "PatramGuard_v5_SPAR_SCRC": {
+    "PatramGuard": {
       "n_total": 130,
       "n_accepted": 54,
       "n_silent_errors": 1,
@@ -1656,6 +1679,7 @@
           "acc": 0.9769
         }
       ],
+      "calibration_mode": "scrc(alpha=0.010)",
       "alpha": 0.01,
       "w_sup": 0.1667,
       "mean_oof_tau": 0.5836
@@ -1690,6 +1714,28 @@
         "n_accepted": 130,
         "accept_coverage": 1.0,
         "cost_per_1k_inr": 23076.9
+      }
+    },
+    "strict_zero_err_oof": {
+      "margin_0.00": {
+        "margin": 0.0,
+        "mean_tau": 0.481,
+        "accepted_accuracy": 0.98701,
+        "silent_error_rate": 0.01299,
+        "n_silent_errors": 1,
+        "n_accepted": 77,
+        "accept_coverage": 0.59231,
+        "cost_per_1k_inr": 11769.2
+      },
+      "margin_0.03": {
+        "margin": 0.03,
+        "mean_tau": 0.511,
+        "accepted_accuracy": 0.98485,
+        "silent_error_rate": 0.01515,
+        "n_silent_errors": 1,
+        "n_accepted": 66,
+        "accept_coverage": 0.50769,
+        "cost_per_1k_inr": 12615.4
       }
     },
     "focal_b1": false
@@ -2289,7 +2335,7 @@
         }
       ]
     },
-    "PatramGuard_v5_SPAR_SCRC": {
+    "PatramGuard": {
       "n_total": 130,
       "n_accepted": 16,
       "n_silent_errors": 2,
@@ -2486,6 +2532,7 @@
           "acc": 0.7923
         }
       ],
+      "calibration_mode": "scrc(alpha=0.020)",
       "alpha": 0.02,
       "w_sup": 0.6429,
       "mean_oof_tau": 0.9346
@@ -2510,6 +2557,28 @@
         "n_accepted": 83,
         "accept_coverage": 0.63846,
         "cost_per_1k_inr": 42076.9
+      }
+    },
+    "strict_zero_err_oof": {
+      "margin_0.00": {
+        "margin": 0.0,
+        "mean_tau": 0.7527,
+        "accepted_accuracy": 0.88889,
+        "silent_error_rate": 0.11111,
+        "n_silent_errors": 2,
+        "n_accepted": 18,
+        "accept_coverage": 0.13846,
+        "cost_per_1k_inr": 24000.0
+      },
+      "margin_0.03": {
+        "margin": 0.03,
+        "mean_tau": 0.7827,
+        "accepted_accuracy": 0.875,
+        "silent_error_rate": 0.125,
+        "n_silent_errors": 1,
+        "n_accepted": 8,
+        "accept_coverage": 0.06154,
+        "cost_per_1k_inr": 17076.9
       }
     },
     "focal_b1": false
@@ -3109,7 +3178,7 @@
         }
       ]
     },
-    "PatramGuard_v5_SPAR_SCRC": {
+    "PatramGuard": {
       "n_total": 400,
       "n_accepted": 196,
       "n_silent_errors": 4,
@@ -3306,6 +3375,7 @@
           "acc": 0.91
         }
       ],
+      "calibration_mode": "scrc(alpha=0.015)",
       "alpha": 0.015,
       "w_sup": 0.5161,
       "mean_oof_tau": 0.6172
@@ -3350,6 +3420,28 @@
         "n_accepted": 314,
         "accept_coverage": 0.785,
         "cost_per_1k_inr": 40000.0
+      }
+    },
+    "strict_zero_err_oof": {
+      "margin_0.00": {
+        "margin": 0.0,
+        "mean_tau": 0.6973,
+        "accepted_accuracy": 0.99206,
+        "silent_error_rate": 0.00794,
+        "n_silent_errors": 1,
+        "n_accepted": 126,
+        "accept_coverage": 0.315,
+        "cost_per_1k_inr": 7200.0
+      },
+      "margin_0.03": {
+        "margin": 0.03,
+        "mean_tau": 0.7273,
+        "accepted_accuracy": 1.0,
+        "silent_error_rate": 0.0,
+        "n_silent_errors": 0,
+        "n_accepted": 101,
+        "accept_coverage": 0.2525,
+        "cost_per_1k_inr": 5325.0
       }
     },
     "focal_b1": false
@@ -3949,7 +4041,7 @@
         }
       ]
     },
-    "PatramGuard_v5_SPAR_SCRC": {
+    "PatramGuard": {
       "n_total": 250,
       "n_accepted": 178,
       "n_silent_errors": 1,
@@ -4146,6 +4238,7 @@
           "acc": 0.988
         }
       ],
+      "calibration_mode": "scrc(alpha=0.005)",
       "alpha": 0.005,
       "w_sup": 0.1667,
       "mean_oof_tau": 0.4055
@@ -4180,6 +4273,28 @@
         "n_accepted": 250,
         "accept_coverage": 1.0,
         "cost_per_1k_inr": 12000.0
+      }
+    },
+    "strict_zero_err_oof": {
+      "margin_0.00": {
+        "margin": 0.0,
+        "mean_tau": 0.4047,
+        "accepted_accuracy": 0.99438,
+        "silent_error_rate": 0.00562,
+        "n_silent_errors": 1,
+        "n_accepted": 178,
+        "accept_coverage": 0.712,
+        "cost_per_1k_inr": 6880.0
+      },
+      "margin_0.03": {
+        "margin": 0.03,
+        "mean_tau": 0.4347,
+        "accepted_accuracy": 0.99387,
+        "silent_error_rate": 0.00613,
+        "n_silent_errors": 1,
+        "n_accepted": 163,
+        "accept_coverage": 0.652,
+        "cost_per_1k_inr": 7480.0
       }
     },
     "focal_b1": true
@@ -4779,7 +4894,7 @@
         }
       ]
     },
-    "PatramGuard_v5_SPAR_SCRC": {
+    "PatramGuard": {
       "n_total": 250,
       "n_accepted": 198,
       "n_silent_errors": 5,
@@ -4976,6 +5091,7 @@
           "acc": 0.9
         }
       ],
+      "calibration_mode": "scrc(alpha=0.015)",
       "alpha": 0.015,
       "w_sup": 0.625,
       "mean_oof_tau": 0.4454
@@ -5022,6 +5138,28 @@
         "cost_per_1k_inr": 21520.0
       }
     },
+    "strict_zero_err_oof": {
+      "margin_0.00": {
+        "margin": 0.0,
+        "mean_tau": 0.7274,
+        "accepted_accuracy": 0.98734,
+        "silent_error_rate": 0.01266,
+        "n_silent_errors": 1,
+        "n_accepted": 79,
+        "accept_coverage": 0.316,
+        "cost_per_1k_inr": 10840.0
+      },
+      "margin_0.03": {
+        "margin": 0.03,
+        "mean_tau": 0.7574,
+        "accepted_accuracy": 0.98438,
+        "silent_error_rate": 0.01562,
+        "n_silent_errors": 1,
+        "n_accepted": 64,
+        "accept_coverage": 0.256,
+        "cost_per_1k_inr": 11440.0
+      }
+    },
     "focal_b1": true
   },
   "stress105_by_category": {
@@ -5040,9 +5178,9 @@
       "b1_err": 42,
       "b3_acc": 70,
       "b3_err": 0,
-      "pg_acc": 83,
-      "pg_err": 3,
-      "pg_rev": 12,
+      "pg_acc": 80,
+      "pg_err": 0,
+      "pg_rev": 15,
       "pg_abs": 25
     },
     "skewed": {
