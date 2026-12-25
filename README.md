@@ -41,23 +41,23 @@ All numbers below come **directly from real `bharatgenai/Patram1.5-7B` inference
 
 ---
 
-## Six Research-Grounded Architecture Layers
+## System Architecture
 
-1. **Zero-Shot VLM Internal-State DIQA (`arXiv:2612.27669`):** Page readability proxy from Patram 1.5's first-128-token logprob, margin, and entropy at zero extra GPU cost.
-2. **Prior-Debiased 1-Token `Yes/No` Logits (`arXiv:2612.32927`):** Measured a massive blank-image negative prior on Patram 1.5 (**`field = -3.17`, `qa = -1.73`** vs. `-0.16` on `Qwen2.5-VL-3B`); subtracting this prior and passing the margin continuously unlocks high coverage on multilingual receipts.
+1. **Internal-State Readability Estimation (`arXiv:2612.27669`):** Page readability proxy from Patram 1.5's first-128-token logprob, margin, and entropy at zero extra GPU cost.
+2. **Prior-Debiased 1-Token `Yes/No` Logits (`arXiv:2612.32927`):** Measured a substantial blank-image negative prior on Patram 1.5 (**`field = -3.17`, `qa = -1.73`** vs. `-0.16` on `Qwen2.5-VL-3B`); subtracting this prior and passing the margin continuously improves coverage on multilingual receipts.
 3. **Visual Grounding Shift (`VGS`, VCD / `arXiv:2612.36063`):** Contrasts clean vs. heavily blurred (radius 14) logits to flag memorized-prior hallucinations.
-4. **VLM-Safe Restoration + GRC Probes (`arXiv:2603.19790`, avoiding `HalluciText arXiv:2612.12446`):** Soft LAB CLAHE + `UnsharpMask` + reversed-key `1.5×` crops + `±2°` geometric probes (intentionally avoids diffusion SR which hallucinates digits).
-5. **SPAR Fixed-Focal Heterogeneous Peer Agreement (`arXiv:2612.39637`):** Patram 1.5 remains the sole document reader; Phase 2 runs `Qwen/Qwen2.5-VL-3B-Instruct` + CPU `RapidOCR` to compute *Focal Isolation* vs. *Peer Ambiguity* and percentile-rank alignment.
-6. **Recall-Guaranteed Injection Shield (`arXiv:2612.19168`) + Tunable Calibration:** Dual-channel 12× contrast-stretched footer audit (`20/20`, `0%` clean FPR, `86.1%` 95% Clopper-Pearson Recall LCB) + Empirical-Bayes OOF stack supporting both Strict Zero-Error and Cross-Conformal SCRC modes.
+4. **Non-Generative Restoration & GRC Probes (`arXiv:2603.19790`, avoiding `arXiv:2612.12446`):** Soft LAB CLAHE + `UnsharpMask` + reversed-key `1.5×` crops + `±2°` geometric probes (avoids diffusion SR, which can hallucinate digits).
+5. **Fixed-Focal SPAR Peer Agreement (`arXiv:2612.39637`):** Patram 1.5 remains the sole document reader; Phase 2 runs `Qwen/Qwen2.5-VL-3B-Instruct` + CPU `RapidOCR` to compute *Focal Isolation* vs. *Peer Ambiguity* and percentile-rank alignment.
+6. **Prompt-Injection Audit (`arXiv:2612.19168`) & Calibration:** Dual-channel 12× contrast-stretched footer audit (`20/20`, `0%` clean FPR, `86.1%` 95% Clopper-Pearson Recall LCB) + Empirical-Bayes OOF stack supporting both Strict Zero-Error and Cross-Conformal SCRC modes.
 
-## Headline Component Ablations (`OCRBench` & `CORD-v2`)
+## Component Ablations (`OCRBench` & `CORD-v2`)
 
 | Variant | `OCRBench` AURC | `OCRBench` Cov@99% | `CORD-v2` AURC | `CORD-v2` Cov@99% |
 | :--- | :---: | :---: | :---: | :---: |
 | **`PatramGuard` Full (SPAR + Debiased YN + VGS + SCRC)** | **0.0138** | **68.4%** | **0.0236** | **50.0%** |
 | `- SPAR` (no `Qwen2.5-VL-3B` heterogeneous peer) | 0.0148 | **44.0% (−24.4 pts)** | 0.0234 | 52.8% |
 | `- Debiased YN / VGS` | 0.0137 | 71.2% | 0.0241 | 51.5% |
-| *Negative Ablation:* Binary Sauvola (hurts SigLIP2!) | 0.7180 | — *(8.6% cov)* | — | — |
+| *Negative Ablation:* Binary Sauvola | 0.7180 | — *(8.6% cov)* | — | — |
 
 ## Reproducibility & Quickstart
 
@@ -85,7 +85,8 @@ patram-guard/
 ├── src/patram_guard/               # Core pipeline, validators, vision, calibrator & stress generator
 ├── scripts/
 │   ├── analyze_results.py          # Reproduces all metrics, ablations, figure & failure gallery
-│   └── build_writeup_pdf.py        # Rebuilds the compact 2-page PDF write-up
+│   ├── build_paper_figures.py      # Generates monochrome IEEE-style paper figures
+│   └── build_writeup_pdf.py        # Rebuilds the 2-page IEEE-style PDF write-up
 ├── notebooks/
 │   └── kaggle_t4x2_runner.ipynb    # Kaggle GPU T4×2 runner notebook
 ├── results/benchmarks/             # Real Patram 1.5-7B + SPAR peer outputs, JSONs & master figure
