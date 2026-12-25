@@ -79,7 +79,6 @@ python scripts/build_writeup_pdf.py
 patram-guard/
 ├── eval.py                         # Single-command evaluation script (mock or full Patram 1.5)
 ├── PatramGuard_Track3_Writeup.pdf  # 2-page technical write-up (tables, plots, ablations, failures)
-├── DEMO_VIDEO_SCRIPT.md            # Timestamped ≤3-minute demo video script
 ├── requirements.txt                # Tested Python dependencies (transformers==4.57.6)
 ├── pyproject.toml                  # Package metadata
 ├── LICENSE                         # Apache License 2.0
@@ -96,6 +95,5 @@ patram-guard/
 
 ## Key Deliverables in This Repository
 - **`PatramGuard_Track3_Writeup.pdf`** — Strictly **2-page** technical write-up with Master Table, `2×3` Risk–Coverage & Cost plot, Stress105 breakdown, SPAR ablation & honest failure analysis.
-- **`DEMO_VIDEO_SCRIPT.md`** — Timestamped ≤3-minute demo video script.
 - **`results/benchmarks/`** — Raw real Kaggle predictions, `master_summary.json`, `failure_gallery.md`, and `fig_master_risk_coverage.png`.
 - **`assets/samples/`** — Watermarked synthetic stress & prompt-injection invoices (`NO REAL PII`).
