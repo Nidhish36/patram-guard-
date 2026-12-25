@@ -82,11 +82,13 @@ def build_pdf(render_preview: bool = False) -> None:
         font-size: 8.0pt;
         color: #333333;
         font-style: italic;
+        text-align: center;
         margin: 0 0 2pt 0;
       }}
       .meta {{
         font-size: 7.2pt;
         color: #444444;
+        text-align: center;
         margin: 0;
       }}
       .abstract {{
@@ -199,7 +201,12 @@ def build_pdf(render_preview: bool = False) -> None:
       <!-- ============================ PAGE 1 ============================ -->
       <div class="title-block">
         <h1>PatramGuard: Selective Prediction and Prompt-Injection<br/>Defense for Patram 1.5</h1>
-        <p style="font-size: 8.8pt; color: #111111; margin: 2pt 0 2.5pt 0; font-weight: normal;">Nidhish N Poojary, Sahithya Sambhrama</p>
+        <table style="width: 100%; margin: 4pt 0 3pt 0; border-collapse: collapse; border: none;">
+          <tr>
+            <td style="width: 50%; text-align: center; border: none; padding: 1pt 16pt; font-size: 9.0pt; color: #111111;"><b>Nidhish N Poojary</b></td>
+            <td style="width: 50%; text-align: center; border: none; padding: 1pt 16pt; font-size: 9.0pt; color: #111111;"><b>Sahithya Sambhrama</b></td>
+          </tr>
+        </table>
         <p class="subtitle">Patram Innovision Hackathon &mdash; Track 3: Zero Silent Errors</p>
         <p class="meta">Focal Document Reader: <code>bharatgenai/Patram1.5-7B</code> (fp16, Kaggle T4&times;2) &nbsp;|&nbsp; Code &amp; Data: github.com/Nidhish36/patram-guard-</p>
       </div>
