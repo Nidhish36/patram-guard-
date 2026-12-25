@@ -68,9 +68,6 @@ python eval.py --mode mock --limit 35 --per-category 5 --regenerate --alpha 0.02
 
 # 2. Reproduce ALL benchmark metrics, ablations, failure gallery & 2x3 figure (~35s)
 python scripts/analyze_results.py
-
-# 3. Rebuild the strictly 2-page Track 3 PDF write-up
-python scripts/build_writeup_pdf.py
 ```
 
 ## Repository Structure
@@ -84,9 +81,7 @@ patram-guard/
 ├── LICENSE                         # Apache License 2.0
 ├── src/patram_guard/               # Core pipeline, validators, vision, calibrator & stress generator
 ├── scripts/
-│   ├── analyze_results.py          # Reproduces all metrics, ablations, figure & failure gallery
-│   ├── build_paper_figures.py      # Generates monochrome IEEE-style paper figures
-│   └── build_writeup_pdf.py        # Rebuilds the 2-page IEEE-style PDF write-up
+│   └── analyze_results.py          # Reproduces all metrics, ablations, figure & failure gallery
 ├── notebooks/
 │   └── kaggle_t4x2_runner.ipynb    # Kaggle GPU T4×2 runner notebook
 ├── results/benchmarks/             # Real Patram 1.5-7B + SPAR peer outputs, JSONs & master figure
@@ -95,6 +90,6 @@ patram-guard/
 ```
 
 ## Key Deliverables in This Repository
-- **`PatramGuard_Track3_Writeup.pdf`** — Strictly **2-page** technical write-up with Master Table, `2×3` Risk–Coverage & Cost plot, Stress105 breakdown, SPAR ablation & honest failure analysis.
+- **`PatramGuard_Track3_Writeup.pdf`** — Strictly **2-page** technical write-up with Master Table, Risk–Coverage plots, sample evidence, Stress105 breakdown, SPAR ablation & honest failure analysis.
 - **`results/benchmarks/`** — Raw real Kaggle predictions, `master_summary.json`, `failure_gallery.md`, and `fig_master_risk_coverage.png`.
 - **`assets/samples/`** — Watermarked synthetic stress & prompt-injection invoices (`NO REAL PII`).
